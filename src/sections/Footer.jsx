@@ -37,7 +37,7 @@ const Footer = () => {
           </div>
           <div className="flex justify-center gap-4 whitespace-nowrap"> 
             <a
-              href="https://leetcode.com/u/ShardenduMishra22/" // Your LeetCode link
+              href="https://leetcode.com/u/MishraShardendu22/" // Your LeetCode link
               className="flex items-center px-3 py-2 rounded-full bg-gray-700 hover:bg-gray-600 transition-colors duration-300"
               target="_blank"
               rel="noopener noreferrer"
