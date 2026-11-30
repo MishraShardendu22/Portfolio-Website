@@ -99,7 +99,7 @@ const Navbar = () => {
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-black/90 shadow-lg backdrop-blur-sm' : 'bg-transparent'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
-          <div className="flex items-center cursor-pointer" onClick={() => window.open('https://www.linkedin.com/in/shardendumishra22/', '_blank')}>
+          <div className="flex items-center cursor-pointer" onClick={() => window.open('https://www.linkedin.com/in/mishrashardendu22/', '_blank')}>
             {profileImage ? (
               <img
                 src={profileImage}
